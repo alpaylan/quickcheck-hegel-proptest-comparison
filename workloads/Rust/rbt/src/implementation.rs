@@ -352,7 +352,6 @@ pub(crate) fn del(x: i32, s: Tree, f: usize) -> Option<Tree> {
         E => Some(E),
         T(_, box a, y, vy, box b) => {
             /*| */
-            /*|
             if x < y {
                 let tp = del_left(x, a, y, vy, b, fp)?;
                 Some(tp)
@@ -363,8 +362,8 @@ pub(crate) fn del(x: i32, s: Tree, f: usize) -> Option<Tree> {
                 let tp = join(a, b)?;
                 Some(tp)
             }
-            */
             /*|| delete_4 */
+            /*|
             if x < y {
                 del(x, a, fp)
             } else if y < x {
@@ -372,6 +371,7 @@ pub(crate) fn del(x: i32, s: Tree, f: usize) -> Option<Tree> {
             } else {
                 join(a, b)
             }
+            */
             /*|| delete_5 */
             /*|
             if y < x {
