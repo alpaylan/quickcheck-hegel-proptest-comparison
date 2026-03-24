@@ -1,0 +1,28 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "mutations": ["insert_1"],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {"strategy": "hegel", "property": "InsertPost"},
+      {"strategy": "hegel", "property": "InsertModel"},
+      {"strategy": "hegel", "property": "DeleteInsert"}
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": ["delete_4"],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {"strategy": "hegel", "property": "DeleteDelete"},
+      {"strategy": "hegel", "property": "DeleteModel"},
+      {"strategy": "hegel", "property": "DeletePost"}
+    ]
+  }
+]
