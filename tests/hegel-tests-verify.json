@@ -1,0 +1,13 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "trials": 1,
+    "timeout": 61,
+    "cross": false,
+    "mutations": ["insert_1"],
+    "tasks": [
+      {"strategy": "hegel", "property": "InsertPost", "counterexample": "DOCS-HEGEL-EXPECTED"}
+    ]
+  }
+]
