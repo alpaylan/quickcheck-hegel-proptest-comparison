@@ -1,0 +1,222 @@
+[
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "shift_var_none"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 1)) (Bool #t)))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 1)) (Bool #t)))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "shift_var_all"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (Abs TBool (Var 0))) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (Abs TBool (Var 0))) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "shift_var_leq"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Var 0))) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Var 0))) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "shift_abs_no_incr"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (Abs TBool (Var 0))) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (Abs TBool (Var 0))) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "subst_var_all"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(Abs (TFun TBool TBool) (App (Abs TBool (Var 1)) (Bool #t)))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(Abs (TFun TBool TBool) (App (Abs TBool (Var 1)) (Bool #t)))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "subst_var_none"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (Var 0)) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (Var 0)) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "subst_abs_no_shift"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Var 0))) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Var 0))) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "subst_abs_no_incr"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Bool #t))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(App (Abs TBool (Abs (TFun TBool TBool) (Var 1))) (Bool #t))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "substTop_no_shift"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 1)) (Bool #t)))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 1)) (Bool #t)))"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "stlc",
+    "mutations": [
+      "substTop_no_shift_back"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "proptest",
+        "property": "SinglePreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 0)) (Var 0)))"
+      },
+      {
+        "strategy": "proptest",
+        "property": "MultiPreserve",
+        "counterexample": "(Abs TBool (App (Abs TBool (Var 0)) (Var 0)))"
+      }
+    ]
+  }
+]
