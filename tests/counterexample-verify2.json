@@ -1,0 +1,13 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "trials": 1,
+    "timeout": 61,
+    "cross": false,
+    "mutations": ["union_8"],
+    "tasks": [
+      {"strategy": "quickcheck", "property": "UnionModel", "counterexample": "DOCS-CE-REMOVE"}
+    ]
+  }
+]
