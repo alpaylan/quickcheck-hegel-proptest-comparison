@@ -1,0 +1,15 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "trials": 1,
+    "timeout": 3,
+    "cross": false,
+    "mutations": ["delete_4"],
+    "tasks": [
+      {"strategy": "quickcheck", "property": "DeletePost"},
+      {"strategy": "hegel", "property": "DeletePost"},
+      {"strategy": "proptest", "property": "DeletePost"}
+    ]
+  }
+]

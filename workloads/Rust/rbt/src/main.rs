@@ -3,31 +3,103 @@ use rbt::spec;
 
 use hegel::{HealthCheck, Hegel, Settings};
 use proptest::test_runner::{Config, TestCaseError, TestRunner};
-use std::time::Duration;
+use std::any::Any;
+use std::panic::{self, AssertUnwindSafe};
+use std::time::{Duration, Instant};
+
+fn panic_message(payload: Box<dyn Any + Send>) -> String {
+    if let Some(msg) = payload.downcast_ref::<&str>() {
+        (*msg).to_string()
+    } else if let Some(msg) = payload.downcast_ref::<String>() {
+        msg.clone()
+    } else {
+        "panic without message".to_string()
+    }
+}
+
+fn emit_result(
+    status: &str,
+    tests: u64,
+    discards: u64,
+    counterexample: Option<String>,
+    error: Option<String>,
+    started: Instant,
+) {
+    let elapsed = format!("{}ns", started.elapsed().as_nanos());
+    let result = serde_json::json!({
+        "counterexample": counterexample,
+        "discards": discards,
+        "error": error,
+        "execution_time": null,
+        "generation_time": null,
+        "shrinking_time": null,
+        "status": status,
+        "tests": tests,
+        "time": elapsed,
+    });
+    println!("{}", result);
+}
 
 fn run_hegel(property: &str) {
+    use std::cell::Cell;
+
+    let started = Instant::now();
+    let draws = Cell::new(0_u64);
+    let discards = Cell::new(0_u64);
+
     let num_tests = 200_000_000;
     let settings = Settings::new()
         .test_cases(num_tests)
         .suppress_health_check([HealthCheck::FilterTooMuch]);
 
-    Hegel::new(|tc| {
-        let Some((_sample, result)) = rbt::strategies::hegel::draw_case(property, &tc) else {
-            panic!("Unknown property: {}", property);
-        };
-        match result {
-            Some(true) => {}
-            Some(false) => panic!("Property failed: {}", property),
-            None => tc.assume(false),
+    let previous_hook = panic::take_hook();
+    panic::set_hook(Box::new(|_| {}));
+    let outcome = panic::catch_unwind(AssertUnwindSafe(|| {
+        Hegel::new(|tc| {
+            draws.set(draws.get().saturating_add(1));
+            let Some((_sample, result)) = rbt::strategies::hegel::draw_case(property, &tc) else {
+                panic!("Unknown property: {}", property);
+            };
+            match result {
+                Some(true) => {}
+                Some(false) => panic!("Property failed: {}", property),
+                None => {
+                    discards.set(discards.get().saturating_add(1));
+                    tc.assume(false)
+                }
+            }
+        })
+        .settings(settings)
+        .run();
+    }));
+    panic::set_hook(previous_hook);
+
+    match outcome {
+        Ok(()) => emit_result("passed", draws.get(), discards.get(), None, None, started),
+        Err(payload) => {
+            let msg = panic_message(payload);
+            let failed = msg.contains("Property failed") || msg.contains("Property test failed");
+            if failed {
+                emit_result("failed", draws.get(), discards.get(), Some(msg), None, started);
+            } else {
+                emit_result("aborted", draws.get(), discards.get(), None, Some(msg), started);
+            }
         }
-    })
-    .settings(settings)
-    .run();
+    }
 }
 
 fn run_proptest(property: &str) {
+    let started = Instant::now();
     let Some(strategy) = rbt::strategies::proptest::strategy_for(property) else {
-        panic!("Unknown property: {}", property);
+        emit_result(
+            "aborted",
+            0,
+            0,
+            None,
+            Some(format!("Unknown property: {}", property)),
+            started,
+        );
+        return;
     };
 
     let num_tests = 200_000_000_u32;
@@ -36,18 +108,36 @@ fn run_proptest(property: &str) {
         max_global_rejects: num_tests.saturating_mul(20),
         ..Config::default()
     });
+    let tests = std::cell::Cell::new(0_u64);
+    let discards = std::cell::Cell::new(0_u64);
 
     let result = runner.run(&strategy, |(_sample, outcome)| match outcome {
-        Some(true) => Ok(()),
+        Some(true) => {
+            tests.set(tests.get().saturating_add(1));
+            Ok(())
+        }
         Some(false) => Err(TestCaseError::fail(format!(
             "Property failed: {}",
             property
         ))),
-        None => Err(TestCaseError::reject("discarded by property")),
+        None => {
+            tests.set(tests.get().saturating_add(1));
+            discards.set(discards.get().saturating_add(1));
+            Err(TestCaseError::reject("discarded by property"))
+        }
     });
 
-    if let Err(err) = result {
-        panic!("proptest failed for {}: {}", property, err);
+    match result {
+        Ok(()) => emit_result("passed", tests.get(), discards.get(), None, None, started),
+        Err(err) => {
+            let msg = err.to_string();
+            let aborted = msg.to_ascii_lowercase().contains("reject");
+            if aborted {
+                emit_result("aborted", tests.get(), discards.get(), None, Some(msg), started);
+            } else {
+                emit_result("failed", tests.get(), discards.get(), Some(msg), None, started);
+            }
+        }
     }
 }
 
