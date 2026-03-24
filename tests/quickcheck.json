@@ -1,0 +1,814 @@
+[
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_3"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "delete_4"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "delete_5"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_6"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "UnionValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_7"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "UnionValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_8"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "delete_4"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_3"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "delete_5"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_insert"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_delete"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteValid"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_balLeft"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_balRight"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_join_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteValid"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_join_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "no_balance_insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "no_balance_insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_none"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_all"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_leq"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_abs_no_incr"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_var_all"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_var_none"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_abs_no_shift"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_abs_no_incr"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "substTop_no_shift"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "substTop_no_shift_back"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "quickcheck",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "quickcheck",
+                "property": "MultiPreserve"
+            }
+        ]
+    }
+]
