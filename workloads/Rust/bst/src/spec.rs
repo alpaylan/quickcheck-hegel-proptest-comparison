@@ -178,7 +178,8 @@ pub fn prop_insert_delete(t: Tree, k: i32, k2: i32, v: i32) -> Option<bool> {
 pub fn prop_insert_union(t: Tree, t2: Tree, k: i32, v: i32) -> Option<bool> {
     is_bst(&t).implies(|| {
         is_bst(&t2).implies(|| {
-            insert(k, v, union(t.clone(), t2.clone())) == union(insert(k, v, t.clone()), t2.clone())
+            insert(k, v, union(t.clone(), t2.clone()))
+                == union(insert(k, v, t.clone()), t2.clone())
         })
     })
 }

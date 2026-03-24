@@ -164,7 +164,11 @@ fn sample(property: &str, tests: &str) -> SamplingResult {
                         return SamplingResult {
                             property: "UnionPost".to_string(),
                             tests: passed + discarded + 1,
-                            status: Status::FoundBug(format!("({} {} {})", t1, t2, k)),
+                            status: Status::FoundBug(format!(
+                                "({} {} {})",
+                                t1, t2,
+                                k
+                            )),
                             passed,
                             discarded,
                         };

@@ -28,7 +28,15 @@ impl Display for Tree {
         match self {
             Tree::E => write!(f, "(E)"),
             Tree::T(color, left, key, value, right) => {
-                write!(f, "(T {} {} {} {} {})", color, left, key, value, right)
+                write!(
+                    f,
+                    "(T {} {} {} {} {})",
+                    color,
+                    left,
+                    key,
+                    value,
+                    right
+                )
             }
         }
     }
@@ -141,13 +149,13 @@ pub(crate) fn insert(key: i32, val: i32, t: Tree) -> Tree {
             }
             (x, vx, T(rb, box a, y, vy, box b)) => {
                 /*| */
-                if x < y {
-                    balance(rb, ins(x, vx, a), y, vy, b)
-                } else if y < x {
-                    balance(rb, a, y, vy, ins(x, vx, b))
-                } else {
-                    T(rb, Box::new(a), y, vx, Box::new(b))
-                }
+                                                if x < y {
+                                                    balance(rb, ins(x, vx, a), y, vy, b)
+                                                } else if y < x {
+                                                    balance(rb, a, y, vy, ins(x, vx, b))
+                                                } else {
+                                                    T(rb, Box::new(a), y, vx, Box::new(b))
+                                                }
                 /*|| insert_1 */
                 /*|
                 T(R, Box::new(E), x, vx, Box::new(E))

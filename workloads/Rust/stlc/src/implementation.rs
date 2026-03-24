@@ -109,7 +109,7 @@ pub fn shift(d: i32, expr: &Expr) -> Expr {
             Bool(b) => Bool(*b),
             Abs(typ, body) => {
                 /*| */
-                Abs(typ.clone(), Box::new(go(c + 1, body, d)))
+                                                Abs(typ.clone(), Box::new(go(c + 1, body, d)))
                 /*|| shift_abs_no_incr */
                 /*|
                 Abs(typ.clone(), Box::new(go(c, body, d)))

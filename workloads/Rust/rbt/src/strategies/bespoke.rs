@@ -74,7 +74,7 @@ pub(crate) fn insert(key: i32, val: i32, t: Tree) -> Tree {
 }
 
 pub(crate) fn bespoke(g: &mut Gen) -> Tree {
-    let s = g.size() + 1;
+    let s= g.size() + 1;
     let sz = choose(1, s, g);
     let kvs = gen_kvs(sz, g);
     kvs.iter().fold(E, |t, (k, v)| insert(*k, *v, t))
