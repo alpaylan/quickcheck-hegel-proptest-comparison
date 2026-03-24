@@ -1,0 +1,814 @@
+[
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "insert_3"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "delete_4"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "delete_5"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_6"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "UnionValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_7"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "UnionValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "bst",
+        "mutations": [
+            "union_8"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "UnionPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertUnion"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionDeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "UnionUnionAssoc"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "delete_4"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "insert_3"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertPost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "delete_5"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteModel"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeletePost"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_insert"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_delete"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteValid"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_balLeft"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_balRight"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_join_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteValid"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "miscolor_join_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "DeleteValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "no_balance_insert_1"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "rbt",
+        "mutations": [
+            "no_balance_insert_2"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "InsertValid"
+            },
+            {
+                "strategy": "hegel",
+                "property": "DeleteInsert"
+            },
+            {
+                "strategy": "hegel",
+                "property": "InsertDelete"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_none"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_all"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_var_leq"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "shift_abs_no_incr"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_var_all"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_var_none"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_abs_no_shift"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "subst_abs_no_incr"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "substTop_no_shift"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    },
+    {
+        "language": "Rust",
+        "workload": "stlc",
+        "mutations": [
+            "substTop_no_shift_back"
+        ],
+        "trials": 10,
+        "timeout": 60.0,
+        "cross": false,
+        "tasks": [
+            {
+                "strategy": "hegel",
+                "property": "SinglePreserve"
+            },
+            {
+                "strategy": "hegel",
+                "property": "MultiPreserve"
+            }
+        ]
+    }
+]
