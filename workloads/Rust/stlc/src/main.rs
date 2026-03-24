@@ -1,0 +1,88 @@
+use stlc::spec;
+use stlc::strategies::bespoke::ExprOpt;
+
+use hegel::{HealthCheck, Hegel, Settings};
+use proptest::test_runner::{Config, TestCaseError, TestRunner};
+use std::time::Duration;
+
+fn run_hegel(property: &str) {
+    let num_tests = 200_000_000;
+    let settings = Settings::new()
+        .test_cases(num_tests)
+        .suppress_health_check([HealthCheck::FilterTooMuch]);
+
+    Hegel::new(|tc| {
+        let Some((_sample, result)) = stlc::strategies::hegel::draw_case(property, &tc) else {
+            panic!("Unknown property: {}", property);
+        };
+        match result {
+            Some(true) => {}
+            Some(false) => panic!("Property failed: {}", property),
+            None => tc.assume(false),
+        }
+    })
+    .settings(settings)
+    .run();
+}
+
+fn run_proptest(property: &str) {
+    let Some(strategy) = stlc::strategies::proptest::strategy_for(property) else {
+        panic!("Unknown property: {}", property);
+    };
+
+    let num_tests = 200_000_000_u32;
+    let mut runner = TestRunner::new(Config {
+        cases: num_tests,
+        max_global_rejects: num_tests.saturating_mul(20),
+        ..Config::default()
+    });
+
+    let result = runner.run(&strategy, |(_sample, outcome)| match outcome {
+        Some(true) => Ok(()),
+        Some(false) => Err(TestCaseError::fail(format!(
+            "Property failed: {}",
+            property
+        ))),
+        None => Err(TestCaseError::reject("discarded by property")),
+    });
+
+    if let Err(err) = result {
+        panic!("proptest failed for {}: {}", property, err);
+    }
+}
+
+fn main() {
+    let args = std::env::args().collect::<Vec<_>>();
+    if args.len() < 3 {
+        eprintln!("Usage: {} <tool> <property>", args[0]);
+        eprintln!("Available tools: quickcheck, hegel, proptest");
+        eprintln!("Available properties: SinglePreserve, MultiPreserve");
+        return;
+    }
+    let tool = args[1].as_str();
+    let property = args[2].as_str();
+
+    let num_tests = 200_000_000;
+    let mut qc = quickcheck::QuickCheck::new()
+        .tests(num_tests)
+        .max_tests(num_tests * 2)
+        .max_time(Duration::from_secs(60 * 60));
+
+    match tool {
+        "quickcheck" => {
+            let result = match property {
+                "SinglePreserve" => {
+                    qc.quicktest(spec::prop_single_preserve as fn(ExprOpt) -> Option<bool>)
+                }
+                "MultiPreserve" => {
+                    qc.quicktest(spec::prop_multi_preserve as fn(ExprOpt) -> Option<bool>)
+                }
+                _ => panic!("Unknown property: {}", property),
+            };
+            result.print_status();
+        }
+        "hegel" => run_hegel(property),
+        "proptest" => run_proptest(property),
+        _ => panic!("Unknown tool: {}", tool),
+    }
+}
