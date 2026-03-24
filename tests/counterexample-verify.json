@@ -1,0 +1,13 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "trials": 1,
+    "timeout": 61,
+    "cross": false,
+    "mutations": ["insert_1"],
+    "tasks": [
+      {"strategy": "quickcheck", "property": "InsertPost", "counterexample": "DOCS-COUNTEREXAMPLE-SHOULD-NOT-OVERRIDE"}
+    ]
+  }
+]
