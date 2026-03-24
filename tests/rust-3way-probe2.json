@@ -1,0 +1,15 @@
+[
+  {
+    "language": "Rust",
+    "workload": "bst",
+    "trials": 1,
+    "timeout": 2,
+    "cross": false,
+    "mutations": ["insert_2"],
+    "tasks": [
+      {"strategy": "quickcheck", "property": "InsertPost"},
+      {"strategy": "hegel", "property": "InsertPost"},
+      {"strategy": "proptest", "property": "InsertPost"}
+    ]
+  }
+]
