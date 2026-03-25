@@ -1,0 +1,728 @@
+[
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "delete_4"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -1 0 E) 0 3 (T B E 3 0 E)) -1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -1 0 E) 0 3 (T B E 3 0 E)) -1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -1 0 E) 0 3 (T B E 3 0 E)) -1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteModel",
+        "counterexample": "((T B E 1 0 E) 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteModel",
+        "counterexample": "((T B E 1 0 E) 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteModel",
+        "counterexample": "((T B E 1 0 E) 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeletePost",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeletePost",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeletePost",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "(E 0 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "(E 0 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "(E 0 1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "insert_1"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 -1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 -1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 -1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertModel",
+        "counterexample": "((T B E 1 0 E) 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertModel",
+        "counterexample": "((T B E 1 0 E) 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertModel",
+        "counterexample": "((T B E 1 0 E) 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) -3 -3 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) -3 -3 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) -3 -3 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertInsert",
+        "counterexample": "(E 0 1 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertInsert",
+        "counterexample": "(E 0 1 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertInsert",
+        "counterexample": "(E 0 1 0 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "insert_2"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertPost",
+        "counterexample": "((T B E -1 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertModel",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertModel",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertModel",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E -1 0 E) 0 0 1)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E -1 0 E) 0 0 1)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E -1 0 E) 0 0 1)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertInsert",
+        "counterexample": "(E 1 0 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertInsert",
+        "counterexample": "(E 1 0 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertInsert",
+        "counterexample": "(E 1 0 1 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "insert_3"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertPost",
+        "counterexample": "((T B E 0 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertPost",
+        "counterexample": "((T B E 0 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertPost",
+        "counterexample": "((T B E 0 1 E) 0 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertModel",
+        "counterexample": "((T B E -1 1 E) -1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertModel",
+        "counterexample": "((T B E -1 1 E) -1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertModel",
+        "counterexample": "((T B E -1 1 E) -1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertInsert",
+        "counterexample": "(E 3 3 0 1)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertInsert",
+        "counterexample": "(E 3 3 0 1)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertInsert",
+        "counterexample": "(E 3 3 0 1)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "delete_5"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteModel",
+        "counterexample": "((T B (T B E -2 1 E) 0 0 (T B E 1 4 E)) 1)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteModel",
+        "counterexample": "((T B (T B E -2 1 E) 0 0 (T B E 1 4 E)) 1)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteModel",
+        "counterexample": "((T B (T B E -2 1 E) 0 0 (T B E 1 4 E)) 1)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeletePost",
+        "counterexample": "((T B E 3 0 (T R E 4 0 E)) 4 4)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeletePost",
+        "counterexample": "((T B E 3 0 (T R E 4 0 E)) 4 4)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeletePost",
+        "counterexample": "((T B E 3 0 (T R E 4 0 E)) 4 4)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteDelete",
+        "counterexample": "((T B E -4 6 (T R E 9 0 E)) 9 -4)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteDelete",
+        "counterexample": "((T B E -4 6 (T R E 9 0 E)) 9 -4)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteDelete",
+        "counterexample": "((T B E -4 6 (T R E 9 0 E)) 9 -4)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 1 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 1 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 1 1 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_insert"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertValid",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertValid",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertValid",
+        "counterexample": "((T B E 0 0 E) 1 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 1 0 E) 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 1 0 E) 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 1 0 E) 0 0 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_delete"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteValid",
+        "counterexample": "((T B E 0 0 (T R E 1 1 E)) 2)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteValid",
+        "counterexample": "((T B E 0 0 (T R E 1 1 E)) 2)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteValid",
+        "counterexample": "((T B E 0 0 (T R E 1 1 E)) 2)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_balLeft"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 E) 0 0 (T R (T B E 2 2 E) 5 6 (T B E 6 1 E))) -5)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 E) 0 0 (T R (T B E 2 2 E) 5 6 (T B E 6 1 E))) -5)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 E) 0 0 (T R (T B E 2 2 E) 5 6 (T B E 6 1 E))) -5)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -2 6 E) -1 0 (T R (T B E 0 0 E) 3 0 (T B E 5 8 E))) 5 -2)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -2 6 E) -1 0 (T R (T B E 0 0 E) 3 0 (T B E 5 8 E))) 5 -2)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T B E -2 6 E) -1 0 (T R (T B E 0 0 E) 3 0 (T B E 5 8 E))) 5 -2)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_balRight"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T R (T B E -8 0 E) -2 0 (T B E 0 0 E)) 6 0 (T B E 7 6 E)) 7)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T R (T B E -8 0 E) -2 0 (T B E 0 0 E)) 6 0 (T B E 7 6 E)) 7)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T R (T B E -8 0 E) -2 0 (T B E 0 0 E)) 6 0 (T B E 7 6 E)) 7)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T R (T B E -9 1 E) -8 0 (T B E 0 0 E)) 3 0 (T B E 6 5 E)) -9 6)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T R (T B E -9 1 E) -8 0 (T B E 0 0 E)) 3 0 (T B E 6 5 E)) -9 6)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteDelete",
+        "counterexample": "((T B (T R (T B E -9 1 E) -8 0 (T B E 0 0 E)) 3 0 (T B E 6 5 E)) -9 6)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_join_1"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B (T R (T B E -12 2 E) -6 0 (T B E -3 0 E)) -2 0 (T R (T B (T R E 0 0 E) 3 0 E) 4 0 (T B E 5 4 E))) 6 3 (T B (T B E 8 8 E) 9 0 (T B E 10 0 E))) -2)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B (T R (T B E -12 2 E) -6 0 (T B E -3 0 E)) -2 0 (T R (T B (T R E 0 0 E) 3 0 E) 4 0 (T B E 5 4 E))) 6 3 (T B (T B E 8 8 E) 9 0 (T B E 10 0 E))) -2)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B (T R (T B E -12 2 E) -6 0 (T B E -3 0 E)) -2 0 (T R (T B (T R E 0 0 E) 3 0 E) 4 0 (T B E 5 4 E))) 6 3 (T B (T B E 8 8 E) 9 0 (T B E 10 0 E))) -2)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "miscolor_join_2"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 (T R E -4 1 E)) -1 0 (T B (T R E 2 0 E) 4 0 E)) -1)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 (T R E -4 1 E)) -1 0 (T B (T R E 2 0 E) 4 0 E)) -1)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteValid",
+        "counterexample": "((T B (T B E -5 0 (T R E -4 1 E)) -1 0 (T B (T R E 2 0 E) 4 0 E)) -1)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteDelete",
+        "counterexample": "((T (B) (T (B) (E) 0 0 (E)) 1 0 (T (R) (T (B) (E) 2 0 (T (R) (E) 3 0 (E))) 4 0 (T (B) (E) 5 0 (E)))) 4 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteDelete",
+        "counterexample": "((T (B) (T (B) (E) 0 0 (E)) 1 0 (T (R) (T (B) (E) 2 0 (T (R) (E) 3 0 (E))) 4 0 (T (B) (E) 5 0 (E)))) 4 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteDelete",
+        "counterexample": "((T (B) (T (B) (E) 0 0 (E)) 1 0 (T (R) (T (B) (E) 2 0 (T (R) (E) 3 0 (E))) 4 0 (T (B) (E) 5 0 (E)))) 4 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "no_balance_insert_1"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertValid",
+        "counterexample": "((T B (T R E 1 1 E) 2 2 E) 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertValid",
+        "counterexample": "((T B (T R E 1 1 E) 2 2 E) 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertValid",
+        "counterexample": "((T B (T R E 1 1 E) 2 2 E) 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B (T R (T B E -8 0 E) 0 0 (T B E 1 0 (T R E 4 2 E))) 5 3 (T B E 7 4 E)) 7 2 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B (T R (T B E -8 0 E) 0 0 (T B E 1 0 (T R E 4 2 E))) 5 3 (T B E 7 4 E)) 7 2 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B (T R (T B E -8 0 E) 0 0 (T B E 1 0 (T R E 4 2 E))) 5 3 (T B E 7 4 E)) 7 2 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      }
+    ]
+  },
+  {
+    "language": "Rust",
+    "workload": "rbt",
+    "mutations": [
+      "no_balance_insert_2"
+    ],
+    "trials": 10,
+    "timeout": 60.0,
+    "cross": false,
+    "tasks": [
+      {
+        "strategy": "quickcheck",
+        "property": "InsertValid",
+        "counterexample": "((T B E -1 0 E) 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertValid",
+        "counterexample": "((T B E -1 0 E) 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertValid",
+        "counterexample": "((T B E -1 0 E) 0 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 3 3 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 3 3 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "DeleteInsert",
+        "counterexample": "((T B E 0 0 E) 3 3 0)"
+      },
+      {
+        "strategy": "quickcheck",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "hegel",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      },
+      {
+        "strategy": "proptest",
+        "property": "InsertDelete",
+        "counterexample": "(E 0 0 0)"
+      }
+    ]
+  }
+]
